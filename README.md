@@ -1,3 +1,9 @@
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/ML-scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-ML-blue)
+![Optuna](https://img.shields.io/badge/Optuna-Optimization-blue)
+![Research](https://img.shields.io/badge/type-Research-purple)
+
 # VNTR analysis workflow
 
 ## Overview
