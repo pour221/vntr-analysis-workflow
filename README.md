@@ -1,8 +1,8 @@
-# VNTR-based classification analysis
+# VNTR analysis workflow
 
 ## Overview
 
-This repository contains the Python code related to the article **Systematic evaluation of VNTR loci as predictive features for *Yersinia pestis* strains in machine learning approaches**.
+> This repository contains the Python code related to the article **Systematic evaluation of VNTR loci as predictive features for *Yersinia pestis* strains in machine learning approaches**.
 
 The study investigates the discriminatory power of variable number tandem repeat (VNTR) in *Yersinia pestis* using machine learning approaches for three classification tasks:
 
